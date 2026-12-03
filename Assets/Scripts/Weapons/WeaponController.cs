@@ -18,7 +18,7 @@ namespace Lab6.Weapons
             else if (scroll < 0f) SelectPrevious();
 
             for (int i = 0; i < Mathf.Min(3, weapons.Length); i++)
-                if (Input.GetKeyDown(KeyCode.Alpha1 + i)) SelectWeapon(i);
+                if (Input.GetKeyDown((KeyCode)((int)KeyCode.Alpha1 + i))) SelectWeapon(i);
 
             if (Input.GetMouseButton(0) && Current != null)
             {
